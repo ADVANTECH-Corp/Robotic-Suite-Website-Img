@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="brandBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#005EB8"/><stop offset="55%" stop-color="#0284C7"/><stop offset="100%" stop-color="#00A6A6"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <clipPath id="canvasClip"><rect x="0" y="0" width="880" height="200" rx="14"/></clipPath>
+    <clipPath id="c1a"><rect x="16" y="18" width="264" height="50" rx="10"/></clipPath>
+    <clipPath id="c1b"><rect x="16" y="75" width="264" height="50" rx="10"/></clipPath>
+    <clipPath id="c1c"><rect x="16" y="132" width="264" height="50" rx="10"/></clipPath>
+    <clipPath id="c2"><rect x="344" y="60" width="216" height="80" rx="11"/></clipPath>
+    <clipPath id="c3"><rect x="606" y="60" width="258" height="80" rx="11"/></clipPath>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#008B9E"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#6366F1"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <rect x="0" y="0" width="880" height="200" fill="#F8FAFC"/>
+    <rect x="0" y="0" width="880" height="5" fill="url(#brandBar)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="878.5" height="198.5" rx="14" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <g fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 280 43 H 298 Q 306 43 306 51 V 100" stroke="#008B9E"/>
+    <path d="M 280 157 H 298 Q 306 157 306 149 V 100" stroke="#008B9E"/>
+    <path d="M 280 100 H 341" stroke="#008B9E" marker-end="url(#arrowTeal)"/>
+    <path d="M 560 100 H 603" stroke="#6366F1" marker-end="url(#arrowIndigo)"/>
+  </g>
+
+  <g filter="url(#cardShadow)"><rect x="16" y="18" width="264" height="50" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/></g>
+  <g clip-path="url(#c1a)"><rect x="16" y="18" width="5" height="50" fill="#0284C7"/></g>
+  <text x="34" y="48" font-size="15" font-weight="700" fill="#0F172A">psutil</text>
+  <text x="266" y="48" text-anchor="end" font-size="12.5" fill="#475569">CPU &amp; RAM</text>
+
+  <g filter="url(#cardShadow)"><rect x="16" y="75" width="264" height="50" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/></g>
+  <g clip-path="url(#c1b)"><rect x="16" y="75" width="5" height="50" fill="#008B9E"/></g>
+  <text x="34" y="105" font-size="15" font-weight="700" fill="#0F172A">Thermal sysfs</text>
+  <text x="266" y="105" text-anchor="end" font-size="12.5" fill="#475569">thermal_zone*</text>
+
+  <g filter="url(#cardShadow)"><rect x="16" y="132" width="264" height="50" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/></g>
+  <g clip-path="url(#c1c)"><rect x="16" y="132" width="5" height="50" fill="#6366F1"/></g>
+  <text x="34" y="162" font-size="15" font-weight="700" fill="#4338CA">QcPerf HTP</text>
+  <text x="266" y="162" text-anchor="end" font-size="12.5" fill="#475569">QcPerfCoreTest</text>
+
+  <g filter="url(#cardShadow)"><rect x="344" y="60" width="216" height="80" rx="11" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/></g>
+  <g clip-path="url(#c2)"><rect x="344" y="60" width="5" height="80" fill="#008B9E"/></g>
+  <text x="362" y="94" font-size="16" font-weight="700" fill="#0F172A">monitor.py</text>
+  <text x="362" y="118" font-size="13" font-weight="600" fill="#0F766E">1 Hz Telemetry Poller</text>
+
+  <g filter="url(#cardShadow)"><rect x="606" y="60" width="258" height="80" rx="11" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.3"/></g>
+  <g clip-path="url(#c3)"><rect x="606" y="60" width="5" height="80" fill="#6366F1"/></g>
+  <text x="624" y="94" font-size="16" font-weight="700" fill="#0F172A">Live Monitor GUI</text>
+  <text x="624" y="118" font-size="12.5" fill="#475569">CPU · Temp · RAM · Q6 %</text>
+</svg>

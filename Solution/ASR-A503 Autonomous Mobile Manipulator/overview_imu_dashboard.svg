@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="180" viewBox="0 0 880 180" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="brandBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#005EB8"/><stop offset="55%" stop-color="#0284C7"/><stop offset="100%" stop-color="#00A6A6"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <clipPath id="canvasClip"><rect x="0" y="0" width="880" height="180" rx="14"/></clipPath>
+    <clipPath id="c1"><rect x="16" y="52" width="206" height="76" rx="11"/></clipPath>
+    <clipPath id="c2"><rect x="304" y="52" width="222" height="76" rx="11"/></clipPath>
+    <clipPath id="c3a"><rect x="582" y="18" width="282" height="66" rx="10"/></clipPath>
+    <clipPath id="c3b"><rect x="582" y="96" width="282" height="66" rx="10"/></clipPath>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#005EB8"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00A6A6"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <rect x="0" y="0" width="880" height="180" fill="#F8FAFC"/>
+    <rect x="0" y="0" width="880" height="5" fill="url(#brandBar)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="878.5" height="178.5" rx="14" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <g fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 222 90 H 301" stroke="#00A6A6" marker-end="url(#arrowTeal)"/>
+    <path d="M 526 90 H 546 Q 554 90 554 82 V 59 Q 554 51 562 51 H 579" stroke="#005EB8" marker-end="url(#arrowBlue)"/>
+    <path d="M 554 90 V 121 Q 554 129 562 129 H 579" stroke="#00A6A6" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  </g>
+
+  <rect x="234" y="61" width="58" height="22" rx="11" fill="#CCFBF1" stroke="#99F6E4" stroke-width="1"/>
+  <text x="263" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F766E">50 Hz</text>
+
+  <g filter="url(#cardShadow)"><rect x="16" y="52" width="206" height="76" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/></g>
+  <g clip-path="url(#c1)"><rect x="16" y="52" width="5" height="76" fill="#00A6A6"/></g>
+  <text x="34" y="84" font-size="16" font-weight="700" fill="#0F172A">Xsens MTi-3 IMU</text>
+  <text x="34" y="108" font-size="13" fill="#475569">USB /dev/ttyUSB0</text>
+
+  <g filter="url(#cardShadow)"><rect x="304" y="52" width="222" height="76" rx="11" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/></g>
+  <g clip-path="url(#c2)"><rect x="304" y="52" width="5" height="76" fill="#008B9E"/></g>
+  <text x="322" y="84" font-size="16" font-weight="700" fill="#0F172A">xsens_mti_node</text>
+  <text x="322" y="108" font-size="13" font-weight="600" fill="#0F766E">ROS 2 IMU Driver</text>
+
+  <g filter="url(#cardShadow)"><rect x="582" y="18" width="282" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/></g>
+  <g clip-path="url(#c3a)"><rect x="582" y="18" width="5" height="66" fill="#005EB8"/></g>
+  <text x="600" y="45" font-size="15.5" font-weight="700" fill="#0F172A">IMU Dashboard</text>
+  <text x="600" y="67" font-size="12.5" fill="#475569">Tkinter · /imu/data · /filter/euler</text>
+
+  <g filter="url(#cardShadow)"><rect x="582" y="96" width="282" height="66" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.2" stroke-dasharray="5 3"/></g>
+  <g clip-path="url(#c3b)"><rect x="582" y="96" width="5" height="66" fill="#00A6A6"/></g>
+  <text x="600" y="123" font-size="15.5" font-weight="700" fill="#0F172A">RViz2 TF (Opt.)</text>
+  <text x="600" y="145" font-size="12.5" fill="#475569">display.launch.py · imu_link</text>
+</svg>
